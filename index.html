@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framma | Websites & Automation for Growing Businesses</title>
+<meta name="description" content="Framma builds websites and automation systems that help businesses grow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="grain"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">
+    <svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><polygon points="0,14 18,0 26,0 22,8 10,22 4,22 12,12" fill="#2bdc6b"/></svg>
+    Framma
+  </a>
+  <nav class="menu" id="menu">
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#work">Work</a>
+    <a href="#contact" class="btn small">Start a project</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="scene" aria-hidden="true">
+      <div class="orb" id="orb">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="ring r3"></div>
+        <div class="core"></div>
+      </div>
+    </div>
+    <div class="hero-inner">
+      <p class="tag intro i1">Software agency</p>
+      <h1 class="intro i2">We build websites &amp; automation that make businesses <span class="grad">run smarter.</span></h1>
+      <p class="sub intro i3">From a sharp, fast website to systems that handle the boring work for you. Framma turns ideas into tools that grow your business.</p>
+      <div class="cta intro i4">
+        <a href="#contact" class="btn">Start a project</a>
+        <a href="#services" class="btn ghost">See what we do</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track" id="track">
+      <span>Websites</span><span>✦</span><span>Automation</span><span>✦</span><span>Dashboards</span><span>✦</span><span>Payments</span><span>✦</span><span>Booking Systems</span><span>✦</span><span>Custom Tools</span><span>✦</span>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <h2 class="reveal">What we do</h2>
+    <div class="grid">
+      <article class="card tilt reveal"><span class="num">01</span><h3>Websites</h3><p>Modern, fast, mobile-first websites that look premium and turn visitors into customers.</p></article>
+      <article class="card tilt reveal"><span class="num">02</span><h3>Automation systems</h3><p>Replace manual work with systems that track, notify, report and run on their own.</p></article>
+      <article class="card tilt reveal"><span class="num">03</span><h3>Custom business tools</h3><p>Dashboards, booking, payments and internal tools built around how you work.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <h2 class="reveal">How we work</h2>
+    <div class="steps">
+      <div class="step reveal"><b>01 Discover</b><p>We learn your business and your goals.</p></div>
+      <div class="step reveal"><b>02 Design</b><p>You see the look and flow before we build.</p></div>
+      <div class="step reveal"><b>03 Build</b><p>We develop, test and polish everything.</p></div>
+      <div class="step reveal"><b>04 Launch</b><p>We go live and support you after.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <h2 class="reveal">Selected work</h2>
+    <div class="grid">
+      <article class="card work tilt reveal"><h3>Project name</h3><p>Short description of the project and the result.</p></article>
+      <article class="card work tilt reveal"><h3>Project name</h3><p>Short description of the project and the result.</p></article>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2 class="reveal">Let's build something</h2>
+    <p class="sub reveal">Tell us what you need. We'll reply fast.</p>
+    <form id="inquiryForm" class="form reveal">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Your email" required>
+      <textarea id="message" rows="4" placeholder="What do you want to build?" required></textarea>
+      <button type="submit" class="btn">Send on WhatsApp</button>
+      <p class="note" id="formNote"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">© <span id="year"></span> Framma. All rights reserved.</footer>
+
+<script src="script.js"></script>
+</body>
+      </html>
