@@ -66,7 +66,7 @@ function buildMarquee() {
 // IMPORTANT: change the number below to your real number (country code, no + or spaces)
 function sendInquiry(event) {
   event.preventDefault();
-  var phone = '234XXXXXXXXXX';
+  var phone = '2347082797870';
   var name = document.getElementById('name').value.trim();
   var email = document.getElementById('email').value.trim();
   var message = document.getElementById('message').value.trim();
