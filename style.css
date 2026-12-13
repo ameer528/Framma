@@ -30,7 +30,7 @@ h1{font-size:clamp(36px,8vw,78px);line-height:1.04;letter-spacing:-.025em;max-wi
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 
 .scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;perspective:900px;z-index:1;pointer-events:none}
-.orb{position:relative;width:min(85vw,520px);aspect-ratio:1;transform-style:preserve-3d;transition:transform .2s ease-out;opacity:.75;margin-left:min(0px,0vw)}
+.orb{position:relative;width:min(85vw,520px);aspect-ratio:1;transform-style:preserve-3d;transition:transform .2s ease-out;opacity:.75}
 .ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(43,220,107,.6);box-shadow:0 0 40px rgba(43,220,107,.25),inset 0 0 40px rgba(43,220,107,.15)}
 .r1{animation:spin1 16s linear infinite}
 .r2{inset:12%;border-color:rgba(157,255,192,.45);animation:spin2 20s linear infinite}
@@ -61,6 +61,10 @@ h2{font-size:clamp(30px,5vw,48px);margin-bottom:36px;letter-spacing:-.015em}
 .card p{color:var(--muted)}
 .num{color:var(--green);font-family:'Space Grotesk';font-size:14px}
 .work{min-height:200px;background:linear-gradient(145deg,#0b1016,#08240f)}
+
+.thumb{width:calc(100% + 56px);margin:-28px -28px 18px;height:190px;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.visit{display:inline-block;margin-top:14px;color:var(--green);font-weight:500}
+.empty{color:var(--muted)}
 
 .steps{display:grid;gap:16px}
 .step{border-left:2px solid var(--green);padding:6px 0 6px 20px}
